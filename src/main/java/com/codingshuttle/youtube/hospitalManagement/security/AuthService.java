@@ -46,6 +46,7 @@ public class AuthService {
         return new LoginResponseDto(token, user.getId());
     }
 
+
     public User signUpInternal(SignUpRequestDto signupRequestDto, AuthProviderType authProviderType, String providerId) {
         User user = userRepository.findByUsername(signupRequestDto.getUsername()).orElse(null);
 
@@ -76,6 +77,15 @@ public class AuthService {
 
     // login controller
     public SignupResponseDto signup(SignUpRequestDto signupRequestDto) {
+//        User user = userRepository.findByUsername(signupRequestDto.getUsername()).orElse(null);
+//
+//        if(user != null) throw new IllegalArgumentException("User already exists");
+//
+//        user = userRepository.save(User.builder()
+//                .username(signupRequestDto.getUsername())
+//                .password(passwordEncoder.encode(signupRequestDto.getPassword()))
+//                .build()
+//        );
         User user = signUpInternal(signupRequestDto, AuthProviderType.EMAIL, null);
         return new SignupResponseDto(user.getId(), user.getUsername());
     }

@@ -12,8 +12,10 @@ spring:
         client-id: 204915941072-fckl8bu6ouj5lbq3q35ebb8k8hltns50.apps.googleusercontent.com
         client-secret: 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
       github:
-        client-id: Ov23liDNZOj6fRNAyIr7
-        client-secret: 7348245f6010707b73a9242b1fff741cf7bfa953
+#        Ov23liDNZOj6fRNAyIr7
+#        7348245f6010707b73a9242b1fff741cf7bfa953
+        client-id: Ov23ligKtwKvFYaf3o3W
+        client-secret: 8bffddb84d629822e41c73ecd424f002ad3ad23c 7348245f6010707b73a9242b1fff741cf7bfa953
       twitter:
         client-id: asdlfjasldf
         client-secret: asldfjalsdfj

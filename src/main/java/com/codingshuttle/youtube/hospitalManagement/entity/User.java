@@ -2,6 +2,7 @@ package com.codingshuttle.youtube.hospitalManagement.entity;
 
 import com.codingshuttle.youtube.hospitalManagement.entity.type.AuthProviderType;
 import com.codingshuttle.youtube.hospitalManagement.entity.type.RoleType;
+//import com.codingshuttle.youtube.hospitalManagement.security.RolePermissionMapping;
 import com.codingshuttle.youtube.hospitalManagement.security.RolePermissionMapping;
 import jakarta.persistence.*;
 import lombok.*;
@@ -44,7 +45,7 @@ public class User implements UserDetails {
     Set<RoleType> roles = new HashSet<>();
 
     @Override
-    public Collection<? extends GrantedAuthority> getAuthorities() {
+   public Collection<? extends GrantedAuthority> getAuthorities() {
 //        return roles.stream()
 //                .map(role -> new SimpleGrantedAuthority("ROLE_"+role.name()))
 //                .collect(Collectors.toSet());
@@ -57,6 +58,7 @@ public class User implements UserDetails {
                 }
         );
         return authorities;
+//        return List.of();
     }
 }
 

@@ -22,6 +22,7 @@ public class AuthUtil {
     private String jwtSecretKey;
 
     private SecretKey getSecretKey() {
+
         return Keys.hmacShaKeyFor(jwtSecretKey.getBytes(StandardCharsets.UTF_8));
     }
 
